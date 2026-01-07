@@ -1,0 +1,257 @@
+/* ========== HERO SECTION ========== */
+.about-hero {
+    width: 100%;
+    height: 848px;
+    position: relative;
+}
+.about-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.about-hero h2 {
+    position: absolute;
+    bottom: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 42px;
+    font-weight: 800;
+    color: #08204A;
+}
+
+/* ========== ABOUT DESCRIPTION ========== */
+.about-desc {
+    width: 971px;
+    margin: 80px auto;
+    text-align: center;
+}
+.about-desc p {
+    color: #374151;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ========== MISSION & VISION ========== */
+.mv-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px auto 90px;
+}
+.mv-box {
+    width: 50%;
+    padding: 25px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    text-align: center;
+}
+.mv-box h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #08204A;
+    margin-bottom: 8px;
+}
+.mv-box p {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+/* ========== TEAM SECTION ========== */
+
+.team {
+  max-width: 1248px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  padding-top: 5px; 
+}
+
+
+.team .section-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #08204A;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.team-wrapper {
+    width: 1248px; 
+    display: flex;
+    justify-content: space-between;
+}
+
+.team-card {
+    width: 260px;
+    height: 260px;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border-radius: 16px;
+    text-align: center;
+    padding: 70px 10px 10px;
+    position: relative;
+}
+
+.team-card img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    position: absolute;
+    top: -55px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.team-card h3 {
+    margin-top: 15px;
+    color: #08204A;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.team-card p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #687280;
+    line-height: 20px;
+}
+.team {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.team {
+  text-align: center;
+  padding: 70px 0;
+}
+
+.team h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #08204A;
+  margin-bottom: 60px;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  width: 260px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 80px 20px 30px;
+  position: relative;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+  transition: .3s;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid #fff;
+}
+
+.team-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #08204A;
+  margin-top: 70px;
+}
+
+.team-role {
+  font-size: 15px;
+  color: #4A565E;
+  margin: 10px 0 5px;
+}
+
+.team-experience {
+  font-size: 14px;
+  font-weight: 600;
+  color: #08204A;
+}
+
+
+/* ========== STATS ========== */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 40px;
+}
+.stat-box {
+    text-align: center;
+}
+.stat-box i {
+    font-size: 32px;
+    color: #08204A;
+    margin-bottom: 7px;
+}
+.stat-box span {
+    font-weight: 800;
+    color: #08204A;
+}
+
+/* ========== FOOTER CTA ========== */
+.cta-footer {
+    width: 100%;
+    background: #06224b;
+    color: #fff;
+    text-align: center;
+    padding: 60px 0 40px;
+    border-radius: 40px 40px 0 0;
+}
+.cta-footer h3 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+.reg-btn {
+    display: inline-block;
+    background: #fff;
+    color: #08204A;
+    font-weight: 600;
+    padding: 10px 35px;
+    border-radius: 25px;
+    margin-bottom: 22px;
+}
+.social-icons a {
+    color: #fff;
+    margin: 0 8px;
+    font-size: 18px;
+}
+.cta-footer p {
+    margin-top: 18px;
+    font-size: 14px;
+}
+.cta-footer small {
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .team-cards {
+    gap: 20px;
+  }
+  
+  .team-card {
+    width: 85%;
+  }
+}

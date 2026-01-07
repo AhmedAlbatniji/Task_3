@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses | Shifra</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo-circle">
+          <img src="assets/images/logo.png" alt="Logo" />
+        </a>
+
+        <nav class="nav">
+          <ul class="nav-links">
+            <li><a href="index.html">Explore ▼</a></li>
+            <li><a href="courses.html" class="active">Courses ▼</a></li>
+            <li><a href="contact.html">Contact ▼</a></li>
+            <li><a href="about.html">About us ▼</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-right">
+          <span class="bell">🔔</span>
+          <a href="contact.html" class="avatar-circle">A</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero-banner">
+      <img src="assets/images/teacher-banner.png" />
+    </div>
+
+    <section class="course-header container">
+      <h1>
+        Learn from top experts and take your skills to the next level with our
+        featured courses across design, marketing, cybersecurity, web
+        development, and more!
+      </h1>
+
+      <form onsubmit="event.preventDefault();">
+        <div class="search-wrapper">
+          <input type="text" id="searchInput" placeholder="Search Courses" />
+          <i class="fa fa-search"></i>
+        </div>
+      </form>
+    </section>
+
+    <section class="categories container">
+      <h3>All categories</h3>
+      <div class="cat-checks">
+        <label><input type="checkbox" checked /> Design</label>
+        <label><input type="checkbox" /> Marketing</label>
+        <label><input type="checkbox" /> Web Development</label>
+        <label><input type="checkbox" /> Cyber Security</label>
+        <label><input type="checkbox" /> Content Writing</label>
+      </div>
+    </section>
+
+    <h2 class="section-title">Design Courses</h2>
+    <div class="course-grid">
+      <div class="course-card" data-category="UI_UX Fundamentals">
+        <a href="course-details.html">
+          <div class="card-image">
+            <img src="assets/images/design-1.png" class="course-img" />
+            <img src="assets/images/tutor-1.png" class="tutor-img" />
+          </div>
+
+          <h3>UI_UX Fundamentals</h3>
+        </a>
+
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 10 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$55</span>
+        </div>
+      </div>
+
+      <div class="course-card" data-category="Motion Graphic Animation Video">
+        <div class="card-image">
+          <img src="assets/images/design-2.png" class="course-img" />
+          <img src="assets/images/tutor-2.png" class="tutor-img" />
+        </div>
+        <h3>Motion Graphic</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 8 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$29</span>
+        </div>
+      </div>
+
+      <div class="course-card" data-category="Graphic Design Logo Photoshop">
+        <div class="card-image">
+          <img src="assets/images/design-3.png" class="course-img" />
+          <img src="assets/images/tutor-3.png" class="tutor-img" />
+        </div>
+        <h3>Graphic Design</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 32 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$100</span>
+        </div>
+      </div>
+
+      <div class="course-card" data-category="Video Editing Premiere Montage">
+        <div class="card-image">
+          <img src="assets/images/design-4.png" class="course-img" />
+          <img src="assets/images/tutor-4.png" class="tutor-img" />
+        </div>
+        <h3>Video Montage</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 50 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="far fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$20</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Marketing</h2>
+    <div class="course-grid">
+      <div class="course-card" data-category="Digital Marketing Ads Brands">
+        <div class="card-image">
+          <img src="assets/images/marketing-1.png" class="course-img" />
+          <img src="assets/images/tutor-5.png" class="tutor-img" />
+        </div>
+        <h3>Digital Marketing</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 10 lessons</span>
+          <span><i class="fas fa-users"></i> 35 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$70</span>
+        </div>
+      </div>
+
+      <div class="course-card" data-category="Social Media Marketing ">
+        <div class="card-image">
+          <img src="assets/images/marketing-2.png" class="course-img" />
+          <img src="assets/images/tutor-6.png" class="tutor-img" />
+        </div>
+        <h3>Social Media Marketing</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 30 lessons</span>
+          <span><i class="fas fa-users"></i> 15 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="far fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$45</span>
+        </div>
+      </div>
+
+      <div
+        class="course-card"
+        data-category="Content Marketing Strategy Writing"
+      >
+        <div class="card-image">
+          <img src="assets/images/marketing-3.png" class="course-img" />
+          <img src="assets/images/tutor-7.png" class="tutor-img" />
+        </div>
+        <h3>Content Marketing</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$45</span>
+        </div>
+      </div>
+
+      <div class="course-card" data-category="Google Ads Marketing & Analytics">
+        <div class="card-image">
+          <img src="assets/images/marketing-4.png" class="course-img" />
+          <img src="assets/images/tutor-8.png" class="tutor-img" />
+        </div>
+        <h3>Google Ads & Analytics</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 18 lessons</span>
+          <span><i class="fas fa-users"></i> 70 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$35</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Web Development</h2>
+    <div class="course-grid">
+      <div class="course-card" data-category="ReactJS Essentials">
+        <div class="card-image">
+          <img src="assets/images/webdev-1.png" class="course-img" />
+          <img src="assets/images/tutor-9.png" class="tutor-img" />
+        </div>
+        <h3>ReactJS Essentials</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 36 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$90</span>
+        </div>
+      </div>
+      <div
+        class="course-card"
+        data-category="Full Stack Web Development Backend Node"
+      >
+        <div class="card-image">
+          <img src="assets/images/webdev-2.png" class="course-img" />
+          <img src="assets/images/tutor-10.png" class="tutor-img" />
+        </div>
+        <h3>Full-Stack Development</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 120 lessons</span>
+          <span><i class="fas fa-users"></i> 26 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <span class="price">$300</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Database Management">
+        <div class="card-image">
+          <img src="assets/images/webdev-3.png" class="course-img" />
+          <img src="assets/images/tutor-11.png" class="tutor-img" />
+        </div>
+        <h3>Database Management</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 15 lessons</span>
+          <span><i class="fas fa-users"></i> 36 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$87</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Front-End Development">
+        <div class="card-image">
+          <img src="assets/images/webdev-4.png" class="course-img" />
+          <img src="assets/images/tutor-12.png" class="tutor-img" />
+        </div>
+        <h3>Front-End Development</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 33 lessons</span>
+          <span><i class="fas fa-users"></i> 78 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$70</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Cyber Security</h2>
+    <div class="course-grid">
+      <div class="course-card" data-category="Ethical Hacking">
+        <div class="card-image">
+          <img src="assets/images/cyber-1.png" class="course-img" />
+          <img src="assets/images/tutor-13.png" class="tutor-img" />
+        </div>
+        <h3>Ethical Hacking</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 10 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="far fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$55</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Network Security ">
+        <div class="card-image">
+          <img src="assets/images/cyber-2.png" class="course-img" />
+          <img src="assets/images/tutor-14.png" class="tutor-img" />
+        </div>
+        <h3>Network Security</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 30 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="far fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$29</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Cyber Security for Web">
+        <div class="card-image">
+          <img src="assets/images/cyber-3.png" class="course-img" />
+          <img src="assets/images/tutor-15.png" class="tutor-img" />
+        </div>
+        <h3>Cyber Security for Web</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 25 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$100</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Cyber Security  Basics Safety">
+        <div class="card-image">
+          <img src="assets/images/cyber-4.png" class="course-img" />
+          <img src="assets/images/tutor-16.png" class="tutor-img" />
+        </div>
+        <h3>Cyber Security Basic</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 50 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$20</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Content Writing</h2>
+    <div class="course-grid">
+      <div class="course-card" data-category="Content Writing Basic">
+        <div class="card-image">
+          <img src="assets/images/writing-1.png" class="course-img" />
+          <img src="assets/images/tutor-17.png" class="tutor-img" />
+        </div>
+        <h3>Content Writing Basic</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 10 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="far fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$55</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="SEO Writing ">
+        <div class="card-image">
+          <img src="assets/images/writing-2.png" class="course-img" />
+          <img src="assets/images/tutor-18.png" class="tutor-img" />
+        </div>
+        <h3>SEO Writing</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 30 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="far fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$29</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Blog & Article Writing">
+        <div class="card-image">
+          <img src="assets/images/writing-3.png" class="course-img" />
+          <img src="assets/images/tutor-19.png" class="tutor-img" />
+        </div>
+        <h3>Blog & Article Writing</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 25 lessons</span>
+          <span><i class="fas fa-users"></i> 25 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$100</span>
+        </div>
+      </div>
+      <div class="course-card" data-category="Copywriting Marketing ">
+        <div class="card-image">
+          <img src="assets/images/writing-4.png" class="course-img" />
+          <img src="assets/images/tutor-20.png" class="tutor-img" />
+        </div>
+        <h3>Copywriting Marketing</h3>
+        <div class="course-info">
+          <span><i class="fas fa-book"></i> 12 lessons</span>
+          <span><i class="fas fa-users"></i> 50 students</span>
+        </div>
+        <div class="rating-price">
+          <div class="rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="far fa-star"></i>
+          </div>
+          <span class="price">$20</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <h2>Ready to start your learning journey?</h2>
+      <a href="contact.html" class="reg-btn">Register Now</a>
+
+      <div class="social-icons">
+        <a
+          href="https://www.facebook.com/share/17QEAZE1pN/?mibextid=wwXIfr"
+          target="_blank"
+          ><i class="fab fa-facebook-f"></i
+        ></a>
+        <a
+          href="https://whatsapp.com/channel/0029VbBHUCv8kyyDuKmDzh2w"
+          target="_blank"
+          ><i class="fab fa-telegram"></i
+        ></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a
+          href="https://www.instagram.com/code_.center?igsh=OWF3bDY1b3loNG5q"
+          target="_blank"
+          ><i class="fab fa-instagram"></i
+        ></a>
+      </div>
+
+      <p>Privacy Policy | Terms & Conditions</p>
+      <small>© 2025 Shifra Training Center – All Rights Reserved</small>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

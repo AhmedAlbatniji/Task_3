@@ -1,0 +1,271 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#F7F9FC;
+}
+
+/* Header */
+.contact-header{
+    text-align:center;
+    padding:70px 0 40px;
+}
+
+.contact-header h1{
+    font-size:36px;
+    font-weight:700;
+    color:#08204A;
+    margin-bottom:10px;
+}
+
+.contact-header p{
+    color:#4C5566;
+    font-size:15px;
+}
+
+/* ========== NAVBAR ========== */
+.navbar{
+  background:#B8C6D2;
+  padding:18px 0;
+}
+
+.nav-container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo-circle{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  overflow:hidden;
+}
+
+.logo-circle img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:40px;
+}
+
+.nav-links a{
+  color:#fff;
+  font-weight:600;
+  text-decoration:none;
+  transition:.2s ease;
+}
+
+.nav-links a:hover{
+  color:#08204A;
+}
+
+.nav-links a.active{
+  color:#08204A;
+}
+
+.nav-right{
+  display:flex;
+  gap:15px;
+  align-items:center;
+}
+
+.avatar-circle{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:#E0B11D;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+
+/* Layout */
+.contact-wrapper{
+    width:90%;
+    max-width:1100px;
+    margin:0 auto 80px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+/* Form */
+.contact-form{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 8px 22px rgba(0,0,0,0.08);
+}
+
+.contact-form h3{
+    color:#08204A;
+    font-size:20px;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.input-box{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.input-box label{
+    font-size:14px;
+    color:#1B2534;
+    margin-bottom:6px;
+}
+
+.input-box input,
+.input-box textarea{
+    border:1px solid #dfe5ec;
+    border-radius:10px;
+    padding:12px;
+    font-size:14px;
+    outline:none;
+}
+
+.input-box textarea{
+    height:120px;
+    resize:none;
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+    border-color:#08204A;
+}
+
+.send-btn{
+    background:#08204A;
+    color:#fff;
+    padding:12px 22px;
+    border-radius:30px;
+    border:none;
+    font-size:15px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.send-btn:hover{
+    background:#0e2b66;
+}
+
+/* Info */
+.contact-info h3{
+    font-size:20px;
+    font-weight:600;
+    color:#08204A;
+    margin-bottom:20px;
+}
+
+.info-item{
+    font-size:15px;
+    color:#1B2534;
+    margin-bottom:15px;
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.info-item i{
+    color:#08204A;
+}
+
+/* Social */
+.social-links{
+    margin-top:18px;
+    display:flex;
+    gap:18px;
+}
+
+.social-links a{
+    background:#08204A;
+    width:40px;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    color:#fff;
+    font-size:18px;
+    text-decoration:none;
+    transition:.25s ease;
+}
+
+.social-links a:hover{
+    transform:translateY(-4px);
+}
+
+.footer {
+  width: 100%;
+  background: #08204A;
+  color: #fff;
+  text-align: center;
+  padding: 70px 0;
+  border-radius: 30px 30px 0 0;
+}
+
+.footer h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer .reg-btn {
+  display: inline-block;
+  background: #fff;
+  color: #08204A;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.social-icons a {
+  font-size: 24px;
+  color: #fff;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.social-icons a:hover {
+  color: #FF2A2A;
+}
+
+.footer p, .footer small {
+  font-size: 14px;
+  opacity: .9;
+  margin-top: 8px;
+}
+
+
+/* Responsive */
+@media (max-width:850px){
+    .contact-wrapper{
+        grid-template-columns:1fr;
+    }
+}
+

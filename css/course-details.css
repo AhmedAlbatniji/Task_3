@@ -1,0 +1,729 @@
+/* Page Background */
+body{
+  background:#F8F9FB;
+  padding-bottom:80px;
+}
+/* ===== TOP SECTION (Fix image alignment) ===== */
+.details-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+  padding:60px 0;
+}
+
+.details-img img{
+  width:450px;       
+  max-width:100%;
+  border-radius:16px;
+  display:block;
+}
+
+/* Course Title Section */
+.details-header{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:40px;
+  width:90%;
+  max-width:1200px;
+  margin:60px auto;
+}
+
+.details-header img{
+  width:420px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.details-header h1{
+  font-size:36px;
+  font-weight:700;
+  color:#08204A;
+  margin-bottom:18px;
+}
+
+.details-header p{
+  font-size:15px;
+  color:#415067;
+  line-height:1.6;
+}
+
+/* Instructor Box */
+.instructor-box{
+  width:90%;
+  max-width:1200px;
+  background:#fff;
+  padding:25px;
+  border-radius:18px;
+  margin:50px auto;
+  display:flex;
+  align-items:center;
+  gap:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.instructor-box img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.instructor-box h3{
+  font-size:20px;
+  font-weight:600;
+  color:#08204A;
+}
+
+/* Right Sidebar Price Box */
+.price-box{
+  background:#fff;
+  padding:25px;
+  border-radius:18px;
+  width:310px;
+  box-shadow:0 6px 20px rgba(0,0,0,.1);
+  text-align:center;
+}
+
+.price-box h2{
+  font-size:26px;
+  font-weight:700;
+}
+
+.price-box .price{
+  font-size:30px;
+  font-weight:700;
+  color:#FF1E1E;
+  margin:8px 0 10px;
+}
+
+.meta-list{
+  display:flex;
+  justify-content:space-between;
+  margin:10px 0;
+  font-size:14px;
+  color:#263043;
+}
+
+.star i{
+  color:#F2C127;
+}
+
+/* Curriculum */
+.curriculum{
+  width:90%;
+  max-width:1200px;
+  margin:50px auto;
+}
+
+.curriculum-title{
+  font-size:28px;
+  font-weight:700;
+  margin-bottom:20px;
+  color:#08204A;
+}
+
+.curr-item{
+  background:#fff;
+  padding:18px;
+  border-radius:12px;
+  margin-bottom:12px;
+  display:flex;
+  justify-content:space-between;
+  box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+/* Reviews */
+.reviews{
+  width:90%;
+  max-width:1200px;
+  margin:60px auto;
+}
+
+.review-card{
+  background:#fff;
+  padding:20px;
+  border-radius:16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:15px;
+  box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+.review-card img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.review-text{
+  flex:1;
+  margin:0 25px;
+}
+
+.review-text h4{
+  color:#08204A;
+  margin-bottom:5px;
+}
+
+.review-right{
+  font-size:14px;
+  color:#444;
+}
+
+/* Footer */
+.course-footer{
+  background:#08204A;
+  text-align:center;
+  color:#fff;
+  padding:60px 0;
+  width:100%;
+  margin-top:70px;
+  border-radius:30px 30px 0 0;
+}
+
+.course-footer a{
+  background:#fff;
+  padding:10px 18px;
+  border-radius:25px;
+  text-decoration:none;
+  color:#08204A;
+  font-weight:600;
+  display:inline-block;
+  margin-bottom:18px;
+}
+/* === COURSE HEADER SECTION === */
+.course-top {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 60% 40%;
+  gap: 40px;
+  align-items: start;
+}
+
+/* === Title & Description Box === */
+.course-intro h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #08204A;
+  margin-bottom: 12px;
+}
+
+.course-intro p {
+  color: #4C5566;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* === Instructor Box === */
+.instructor-box {
+  background: #FFF;
+  padding: 25px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+  margin-top: 18px;
+}
+
+.instructor-box img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.instructor-box h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.instructor-box span {
+  font-size: 14px;
+  color: #4C5566;
+}
+
+/* === About this course + Price Box === */
+.about-section {
+  margin-top: 60px;
+}
+
+.about-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #08204A;
+  margin-bottom: 18px;
+}
+
+.price-box {
+  width: 340px;
+  background: #FFF;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.price-box h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff2a2a;
+  margin-bottom: 10px;
+}
+
+.price-box .rate {
+  margin: 10px 0;
+}
+
+.price-box .rate i {
+  color: #F2C127;
+}
+
+.price-box .info-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #394150;
+}
+
+.price-box .trainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.price-box .trainer img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.price-box .tags {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.price-box .tags span {
+  background: #EAEFF5;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #08204A;
+  font-weight: 500;
+}
+/* ===== TOP SECTION ===== */
+.details-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:40px;
+  padding:60px 0;
+}
+.details-text h1{
+  font-size:34px;
+  color:#08204A;
+  margin-bottom:18px;
+}
+.details-text p{
+  font-size:18px;
+  color:#4C5566;
+  max-width:430px;
+  line-height:1.6;
+}
+.details-img img{
+  width:420px;
+  border-radius:16px;
+}
+
+
+/* ===== INSTRUCTOR ===== */
+.instructor-box{
+  margin-top:20px;
+}
+.instructor-box h2{
+  font-size:24px;
+  margin-bottom:18px;
+  color:#08204A;
+}
+
+.inst-card{
+  background:white;
+  padding:28px;
+  border-radius:14px;
+  display:flex;
+  align-items:center;
+  gap:22px;
+  box-shadow:0 4px 18px rgba(0,0,0,.08);
+  
+}
+.inst-img{
+  width:68px;
+  height:68px;
+  border-radius:50%;
+  object-fit:cover;
+}
+.inst-info h3{
+  font-size:20px;
+  color:#08204A;
+}
+.inst-info .small{
+  font-size:13px;
+  color:#555;
+  margin-bottom:6px;
+}
+
+
+/* ===== ABOUT + PRICE ===== */
+.about-price{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+  padding:60px 0;
+}
+.about-text h2{
+  font-size:24px;
+  margin-bottom:15px;
+  color:#08204A;
+}
+.about-text p{
+  font-size:18px;
+  max-width:450px;
+  line-height:1.6;
+  color:#4C5566;
+}
+
+.about-course {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  margin: 30px auto;
+}
+
+.about-left {
+  width: 55%;
+}
+
+.about-left h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #08204A;
+  margin-bottom: 18px;
+}
+
+.about-left p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4A5568;
+}
+
+
+/* ::::: PRICE CARD ::::: */
+.price-card {
+  width: 350px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+  border:1px solid #eef1f5;
+}
+
+.price-title {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.price-title h3 {
+  font-size:22px;
+  font-weight:700;
+  color:#08204A;
+}
+
+.price {
+  font-size:26px;
+  color:#ff2a2a;
+  font-weight:700;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  font-size: 14px;
+  margin-bottom: 18px;
+  color: #1B2534;
+}
+
+.rating p {
+  margin: 0;
+  white-space: nowrap; 
+}
+
+
+/* Lessons | Duration | Level */
+.course-data {
+  display:flex;
+  justify-content:space-between;
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.course-data p {
+  font-size:13px;
+  color:#687280;
+}
+
+.course-data span {
+  font-size:16px;
+  font-weight:600;
+  color:#08204A;
+}
+
+.author-sec {
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-bottom:18px;
+}
+
+.author-sec img {
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.author-sec h4 {
+  font-size:15px;
+  font-weight:700;
+  margin-bottom:4px;
+}
+
+.author-sec p {
+  font-size:12px;
+  color:#687280;
+}
+
+/* Badges */
+.badges {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.badges span {
+  background:#eff3fa;
+  padding:6px 12px;
+  border-radius:8px;
+  font-size:13px;
+  color:#08204A;
+}
+
+/* ==== CURRICULUM SECTION ==== */
+.curriculum {
+  margin-top: 50px;
+}
+
+.curriculum h2 {
+  font-size: 26px;
+  color: #08204A;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.curr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.curr-item {
+  background: #fff;
+  padding: 18px 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .07);
+  border: 1px solid #edf0f4;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.curr-item:hover {
+  background: #f7f9fb;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1B2534;
+  margin-bottom: 5px;
+}
+
+.details {
+  font-size: 14px;
+  color: #687280;
+}
+
+.right {
+  font-size: 15px;
+  font-weight: 600;
+  color: #08204A;
+  min-width: 70px;
+  text-align: right;
+}
+
+
+
+/* ===== HERO AREA (TEXT + IMAGE SIDE BY SIDE) ===== */
+.course-hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+  padding:90px 0;
+}
+
+.hero-left{
+  flex:1;
+}
+
+.hero-left h1{
+  font-size:42px;
+  font-weight:700;
+  color:#08204A;
+  margin-bottom:20px;
+}
+
+.hero-left p{
+  font-size:18px;
+  color:#4C5566;
+  line-height:1.6;
+  max-width:480px;
+}
+
+.hero-right{
+  flex:1;
+  display:flex;
+  justify-content:center;
+}
+
+.hero-right img{
+  width:420px;        
+  max-width:100%;
+  display:block;
+}
+
+/*  RESPONSIVE DESIGN */
+
+/* ـــــــــــــ Tablet ـــــــــــــ */
+@media(max-width:1024px){
+
+  .details-top, 
+  .about-course {
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-left p,
+  .about-left p {
+    max-width:100%;
+    margin:auto;
+  }
+
+  .hero-right,
+  .price-card {
+    margin:auto;
+  }
+
+  .price-card {
+    width:100%;
+    max-width:350px;
+  }
+
+  .course-data {
+    gap:20px;
+  }
+}
+
+
+/* ـــــــــــــ Mobile ـــــــــــــ */
+@media(max-width:768px){
+
+  body{
+    padding-bottom:40px;
+  }
+
+  /* Hero Section */
+  .details-top {
+    flex-direction:column;
+    text-align:center;
+    gap:25px;
+  }
+
+  .details-text h1{
+    font-size:26px;
+  }
+
+  .details-img img{
+    width:100%;
+    max-width:320px;
+    margin:auto;
+  }
+
+  /* Instructor Box */
+  .instructor-box{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  /* About + Price */
+  .about-course{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+
+  .about-left{
+    width:100%;
+  }
+
+  .price-card{
+    width:100%;
+    max-width:350px;
+    margin-top:25px;
+  }
+
+  /* Curriculum */
+  .curr-item{
+    padding:14px 18px;
+    font-size:13px;
+  }
+
+  /* Reviews */
+  .review-card{
+    flex-direction:column;
+    text-align:center;
+    gap:15px;
+  }
+
+  .review-text{
+    margin:0;
+  }
+}
